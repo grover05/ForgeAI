@@ -1,0 +1,25 @@
+{
+  "supported_requirements": [
+    "Code Of Conduct documentation",
+    "Leave Policy documentation",
+    "Remote Work Policy documentation",
+    "document_retrieval",
+    "grounded_answering"
+  ],
+  "partially_supported_requirements": [],
+  "unsupported_requirements": [
+    "Questions directly answerable from code_of_conduct.txt",
+    "Questions directly answerable from leave_policy.txt",
+    "Questions directly answerable from remote_work_policy.txt"
+  ],
+  "reasoning": {
+    "Questions directly answerable from code_of_conduct.txt": "No verifiable supporting passages or relevant keywords found in uploaded documents.",
+    "Leave Policy documentation": "Sufficient grounding found in leave_policy.txt (retrieval score: 1.00).",
+    "Remote Work Policy documentation": "Sufficient grounding found in remote_work_policy.txt (retrieval score: 1.00).",
+    "Questions directly answerable from leave_policy.txt": "No verifiable supporting passages or relevant keywords found in uploaded documents.",
+    "Questions directly answerable from remote_work_policy.txt": "No verifiable supporting passages or relevant keywords found in uploaded documents.",
+    "Code Of Conduct documentation": "Sufficient grounding found in code_of_conduct.txt (retrieval score: 1.00).",
+    "document_retrieval": "Capability supported by system architecture and ingested files.",
+    "grounded_answering": "Capability supported by system architecture and ingested files."
+  }
+}

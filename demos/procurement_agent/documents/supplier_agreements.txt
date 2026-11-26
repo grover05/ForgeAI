@@ -1,0 +1,39 @@
+# FLEET PROCUREMENT AND MASTER SUPPLIER AGREEMENTS
+Document ID: PROC-SLA-2026-V3
+Effective Date: February 1, 2026
+Applies To: Fleet Technical Managers, Procurement Officers, Ship Masters
+
+1. Approved Supplier Directory & Terms
+The following primary marine vendors are approved for fleet spare parts procurement:
+
+A. Apex Marine Hydraulics Ltd
+- Contract Reference: AMH-CONT-884
+- Product Lines: Hydraulic systems (HYD prefix), industrial piping valves (VALV prefix).
+- Commercial Terms: Net 30 days from bill of lading.
+- Volume Discount: 5.0% discount on order subtotals exceeding $5,000 USD; 8.0% discount for orders exceeding $15,000 USD.
+- Emergency Air-Freight: Available for urgent dry-dock deliveries with an expedited surcharge of 15% on freight charges.
+
+B. Norse Propulsions AS
+- Contract Reference: NPA-PROP-401
+- Product Lines: Turbochargers (TURBO prefix), steering / rudder sensors (RUDD prefix).
+- Commercial Terms: Net 45 days. Minimum order value of $2,000 USD applies to all standard purchase orders.
+- Warranty: 24 months full replacement coverage from vessel installation date.
+- Lead Time Guarantee: Delivery to Singapore or Rotterdam hubs within 14 calendar days; liquidated damages of 1% per day of delay up to a max of 10%.
+
+C. Oceanic Fuel & Power Corp
+- Contract Reference: OFP-ELEC-9021
+- Product Lines: Filtration consumables (FILT prefix), diesel generator & electrical components (GEN prefix), GPS systems (NAV prefix).
+- Commercial Terms: Net 15 days via electronic wire.
+- Blanket Purchase Order: Under agreement BPA-9021, unit prices for filter elements are fixed through December 31, 2026.
+- Free delivery applies on all routine consumable orders exceeding $1,000 USD.
+
+2. Delegation of Procurement Authority & Sign-Off Limits
+To ensure financial governance across maritime operations, purchase orders must strictly adhere to the following sign-off tiers:
+- Tier 1 (Orders under $2,500 USD): Authorized with approval from a certified Procurement Officer.
+- Tier 2 (Orders between $2,500 and $10,000 USD): Requires written authorization from the Lead Fleet Procurement Manager.
+- Tier 3 (Orders exceeding $10,000 USD): Mandatory dual approval from the Chief Financial Officer and Head of Marine Fleet Operations.
+- Splitting purchase orders to circumvent sign-off thresholds is an audit violation and strictly prohibited.
+
+3. Returns, Warranty Claims, and Restocking
+- Defective or off-spec parts must be reported via Return Merchandise Authorization (RMA) within 30 days of vessel delivery.
+- Non-defective returns requested due to incorrect inventory ordering are subject to a 10% vendor restocking fee.

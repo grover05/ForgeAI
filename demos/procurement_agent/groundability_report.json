@@ -1,0 +1,25 @@
+{
+  "supported_requirements": [
+    "Parts Catalog documentation",
+    "Supplier Agreements documentation",
+    "document_retrieval",
+    "grounded_answering",
+    "numerical_calculation",
+    "tabular_csv_lookup"
+  ],
+  "partially_supported_requirements": [],
+  "unsupported_requirements": [
+    "Questions directly answerable from parts_catalog.csv",
+    "Questions directly answerable from supplier_agreements.txt"
+  ],
+  "reasoning": {
+    "Supplier Agreements documentation": "Sufficient grounding found in supplier_agreements.txt (retrieval score: 1.00).",
+    "Questions directly answerable from supplier_agreements.txt": "No verifiable supporting passages or relevant keywords found in uploaded documents.",
+    "Questions directly answerable from parts_catalog.csv": "No verifiable supporting passages or relevant keywords found in uploaded documents.",
+    "Parts Catalog documentation": "Sufficient grounding found in supplier_agreements.txt (retrieval score: 1.00).",
+    "document_retrieval": "Capability supported by system architecture and ingested files.",
+    "grounded_answering": "Capability supported by system architecture and ingested files.",
+    "numerical_calculation": "Capability supported by system architecture and ingested files.",
+    "tabular_csv_lookup": "Capability supported by system architecture and ingested files."
+  }
+}

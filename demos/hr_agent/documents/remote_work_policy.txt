@@ -1,0 +1,23 @@
+# HYBRID AND REMOTE WORK POLICY
+Document ID: POL-HR-2026-04
+Effective Date: January 1, 2026
+Applies To: Corporate, engineering, and administrative personnel
+
+1. Hybrid Schedule Model
+Standard corporate operations operate under a 3:2 hybrid schedule:
+- Employees are required to work on-site at their designated regional office at least 2 scheduled days per calendar week.
+- Tuesday and Thursday are designated Anchor Team Days across all departments where in-office attendance is mandatory.
+- Fully remote roles are permitted only with prior written approval from the Chief Executive Officer and People Operations.
+
+2. Core Collaboration Hours
+All employees, regardless of physical work location, must be online, active, and accessible on approved communication channels (Slack and Email) during core business hours:
+- Core Hours: 10:00 AM to 4:00 PM local time.
+
+3. Home Office Equipment and Technology Stipend
+Eligible hybrid and approved remote employees receive a one-time non-taxable home office reimbursement stipend of up to $500 USD for ergonomic equipment (monitors, chairs, desks). Receipts must be submitted within 60 days of start date or transition date.
+- The company provides a managed laptop, security token, and dock. Personal devices may not be used to process proprietary customer data without Mobile Device Management (MDM) enrollment.
+
+4. Work from Anywhere (International Remote Work)
+Employees in good standing may work remotely from an approved international jurisdiction for up to 30 calendar days per rolling 12-month period.
+- Formal notice must be submitted at least 21 days in advance to Legal and Tax Compliance to assess permanent establishment and visa tax liabilities.
+- High-risk sanction jurisdictions are strictly excluded from international remote work approval.

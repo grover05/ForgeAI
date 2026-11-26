@@ -1,0 +1,13 @@
+part_number,part_name,category,compatible_vessel,unit_price_usd,lead_time_days,in_stock_qty
+HYD-7721,Hydraulic Main Pump Seal Kit,Hydraulics,BulkCarrier-V1,420.50,7,24
+HYD-7725,High Pressure Hydraulic Relief Valve,Hydraulics,BulkCarrier-V1,890.00,10,12
+TURBO-990,Marine Turbocharger Ceramic Bearing,Propulsion,ContainerShip-C2,1850.00,14,6
+TURBO-995,Turbocharger Compressor Impeller Rotor,Propulsion,ContainerShip-C2,3400.00,21,3
+VALV-304,Seawater Ballast Butterfly Valve DN100,Piping,Tanker-T4,680.00,5,15
+VALV-308,Cryogenic Emergency Shutoff Valve DN50,Piping,LNG-Carrier-L1,1450.00,12,8
+FILT-102,Heavy Fuel Oil Duplex Filter Element,Fuel Systems,BulkCarrier-V1,125.00,3,80
+FILT-108,Lube Oil Centrifuge Coalescer Cartridge,Fuel Systems,ContainerShip-C2,210.00,4,50
+GEN-550,Auxiliary Diesel Injector Nozzle Assembly,Electrical,Tug-G3,310.00,10,35
+GEN-580,Marine Alternator Automatic Voltage Regulator,Electrical,Tug-G3,750.00,8,14
+RUDD-880,Rudder Angle Rotary Indicator Sensor,Navigation,ContainerShip-C2,940.00,12,8
+NAV-410,Dual-Channel Marine GPS Compass Receiver,Navigation,Tanker-T4,1200.00,7,10

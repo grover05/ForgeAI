@@ -1,0 +1,28 @@
+# CODE OF BUSINESS CONDUCT AND ETHICS
+Document ID: POL-CORP-2026-09
+Effective Date: January 1, 2026
+Applies To: All directors, officers, employees, and third-party contractors
+
+1. Workplace Respect and Anti-Harassment
+We maintain a zero-tolerance standard regarding discriminatory conduct, harassment, sexual harassment, bullying, or microaggressions. All individuals are entitled to an equitable environment regardless of race, gender identity, religion, age, disability, or veteran status.
+- Any violation will lead to immediate disciplinary inquiry up to and including summary dismissal without severance.
+
+2. Conflicts of Interest and Outside Employment
+Employees owe undivided commercial loyalty to the organization during active tenure.
+- Secondary employment, freelancing, advisory roles, or directorships with any entity competing with or supplying the company are prohibited unless expressly authorized in writing by the Chief Compliance Officer.
+- Personal investments exceeding 2% in any private supplier or commercial partner must be formally disclosed.
+
+3. Gift and Entertainment Policy
+Employees may not accept gifts, favors, hospitality, or entertainment that could influence commercial judgment.
+- Modest gifts with an estimated retail value of under $50 USD (promotional pens, calendars) may be accepted without declaration.
+- Any gift or entertainment exceeding $50 USD must be logged in the Compliance Declaration Register.
+- Cash, gift cards, or cryptocurrency gifts of any denomination are strictly prohibited under all circumstances.
+
+4. Confidentiality and Information Security
+Employees must protect all non-public proprietary assets, employee personal identifying records, customer trade secrets, and source code.
+- Confidential credentials, encryption passwords, and production keys must never be shared in external channels or public repositories.
+- Confidentiality obligations survive termination of the employment contract for a duration of 36 months.
+
+5. Whistleblower Protection and Reporting
+Reports of unethical conduct, financial irregularity, or safety violations may be submitted anonymously through the 24/7 Ethics Hotline.
+- The company maintains a strict Anti-Retaliation Guarantee. Retaliation against any employee reporting in good faith is grounds for immediate termination.

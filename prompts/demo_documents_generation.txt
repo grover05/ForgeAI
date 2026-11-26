@@ -1,0 +1,5 @@
+Prompt used for synthesizing realistic enterprise demo documents:
+
+"Generate comprehensive, realistic corporate policy and technical procurement documents for benchmarking AI agent generation:
+1. HR Suite: Leave Policy, Remote Work Policy, Code of Conduct with precise numerical limits, tenure rules, carryover cutoffs, and clear boundaries between company policy and personal legal advice.
+2. Ship Spare Parts / Procurement Suite: Tabular parts catalogue CSV with part numbers, compatible vessel classes, unit prices, lead times, and inventory quantities, paired with a Supplier Agreements contract document specifying vendor terms, volume discounts, procurement sign-off thresholds, and shipping SLAs."

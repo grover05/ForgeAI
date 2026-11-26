@@ -1,0 +1,31 @@
+{
+  "scope": [
+    "Code Of Conduct documentation",
+    "Leave Policy documentation",
+    "Remote Work Policy documentation"
+  ],
+  "audience": "Authorized internal staff and end-users",
+  "tone": "Objective, professional, concise, and strictly grounded",
+  "must_answer": [
+    "Questions directly answerable from code_of_conduct.txt",
+    "Questions directly answerable from leave_policy.txt",
+    "Questions directly answerable from remote_work_policy.txt"
+  ],
+  "must_refuse": [
+    "unsupported personal or legal advice",
+    "unsupported personal or legal advice",
+    "confidential credentials and internal keys",
+    "unverified speculation"
+  ],
+  "required_capabilities": [
+    "document_retrieval",
+    "grounded_answering"
+  ],
+  "unsupported_requirements": [],
+  "clarification_qa": [
+    {
+      "question": "Should the agent strictly cite the document name for every policy clause stated?",
+      "answer": "Yes, citations with exact document and section references are required."
+    }
+  ]
+}
