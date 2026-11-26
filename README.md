@@ -230,5 +230,10 @@ All 15 tests verify:
 
 ## Public Deployment
 
-The live Streamlit application is deployed and accessible at:
-- **Live Application:** [https://forgeai-oceanai.streamlit.app](https://forgeai-oceanai.streamlit.app) *(or configure your Streamlit Community Cloud repository link directly to this repo)*
+- **Documentation & Landing Page (GitHub Pages):** [https://grover05.github.io/ForgeAI/](https://grover05.github.io/ForgeAI/)
+- **GitHub Repository:** [https://github.com/grover05/ForgeAI](https://github.com/grover05/ForgeAI)
+- **Streamlit Community Cloud Deployment:**
+  You can deploy the app in one click to Streamlit Community Cloud:
+  1. Open [share.streamlit.io](https://share.streamlit.io)
+  2. Select Repository: `grover05/ForgeAI`, Branch: `main`, Main file path: `app.py`
+  3. Click **Deploy!** (or visit the hosted application link in the repository header).
