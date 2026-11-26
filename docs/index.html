@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ForgeAI — The Agent That Builds Agents</title>
+    <style>
+        :root {
+            --primary: #1e3a8a;
+            --secondary: #3b82f6;
+            --bg: #0f172a;
+            --card-bg: #1e293b;
+            --text: #f8fafc;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --accent: #10b981;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+            padding: 0;
+        }
+        header {
+            padding: 60px 20px 40px;
+            text-align: center;
+            background: linear-gradient(180deg, #1e293b 0%, #0f172a 100%);
+            border-bottom: 1px solid var(--border);
+        }
+        h1 { font-size: 2.75rem; font-weight: 800; margin-bottom: 16px; letter-spacing: -0.025em; }
+        p.subtitle { font-size: 1.25rem; color: var(--text-muted); max-width: 750px; margin: 0 auto 28px; }
+        .badges { display: flex; justify-content: center; gap: 12px; margin-bottom: 24px; flex-wrap: wrap; }
+        .badge { background: #334155; padding: 6px 14px; border-radius: 9999px; font-size: 0.875rem; font-weight: 600; }
+        .cta-group { display: flex; justify-content: center; gap: 16px; margin-top: 20px; }
+        .btn {
+            display: inline-block;
+            padding: 12px 24px;
+            border-radius: 6px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.2s;
+        }
+        .btn-primary { background: var(--secondary); color: #fff; }
+        .btn-primary:hover { background: #2563eb; }
+        .btn-secondary { background: var(--card-bg); border: 1px solid var(--border); color: var(--text); }
+        .btn-secondary:hover { background: #334155; }
+        main { max-width: 1000px; margin: 40px auto; padding: 0 20px; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; margin: 30px 0; }
+        .card { background: var(--card-bg); border: 1px solid var(--border); border-radius: 8px; padding: 24px; }
+        .card h3 { font-size: 1.25rem; margin-bottom: 10px; color: #60a5fa; }
+        .card p { color: var(--text-muted); font-size: 0.95rem; }
+        footer { text-align: center; padding: 40px 20px; border-top: 1px solid var(--border); color: var(--text-muted); font-size: 0.875rem; }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="badges">
+            <span class="badge">OceanAI Assessment</span>
+            <span class="badge">Jr. GenAI Engineer</span>
+            <span class="badge">Production Pipeline</span>
+        </div>
+        <h1>ForgeAI — The Agent That Builds Agents</h1>
+        <p class="subtitle">An autonomous meta-agent system that takes a natural language brief and uploaded documents to create, ground, test, critique, improve, and package production-ready AI agents.</p>
+        <div class="cta-group">
+            <a href="https://github.com/grover05/ForgeAI" class="btn btn-secondary">View GitHub Repository</a>
+            <a href="https://github.com/grover05/ForgeAI#setup--running" class="btn btn-primary">Run Locally & Read Docs</a>
+        </div>
+    </header>
+
+    <main>
+        <section>
+            <h2 style="font-size: 1.8rem; margin-bottom: 16px;">End-to-End Autonomous Pipeline</h2>
+            <p style="color: var(--text-muted); margin-bottom: 24px;">ForgeAI avoids hard-coded domain templates and executes a rigorous multi-stage engineering loop designed to evaluate and iteratively repair AI agents.</p>
+
+            <div class="grid">
+                <div class="card">
+                    <h3>1. Intake Interviewer</h3>
+                    <p>Analyzes agent briefs and ingested document headers. Asks at most 5 clarification questions only when necessary, outputting structured Pydantic requirements.</p>
+                </div>
+                <div class="card">
+                    <h3>2. Groundability Guard</h3>
+                    <p>Inspects the uploaded knowledge base to categorize capabilities into supported, partially supported, and unsupported, explicitly flagging missing facts.</p>
+                </div>
+                <div class="card">
+                    <h3>3. Explainable Tool Selector</h3>
+                    <p>Attaches only required tools (CSV lookup, AST calculator, current date, public Open-Meteo weather API) with transparent reasoning.</p>
+                </div>
+                <div class="card">
+                    <h3>4. Pure-Python BM25 Engine</h3>
+                    <p>Lightweight vector and keyword retrieval that preserves chunk and document metadata with zero OpenMP thread deadlock or external dependencies.</p>
+                </div>
+                <div class="card">
+                    <h3>5. Automatic Eval Generator</h3>
+                    <p>Generates at least 20 evaluation cases spanning answerable, refusal/out-of-scope, ambiguous, multi-document, and edge cases.</p>
+                </div>
+                <div class="card">
+                    <h3>6. Critic-Optimizer Loop</h3>
+                    <p>Runs a hybrid judge, classifies failures into root causes (retrieval miss, prompt defect, hallucination, wrong refusal), and executes targeted repairs across up to 3 iterations.</p>
+                </div>
+            </div>
+        </section>
+
+        <section style="margin-top: 40px;">
+            <h2 style="font-size: 1.8rem; margin-bottom: 16px;">Two Complete Demonstrations Included</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>Demo A: HR Policy Assistant</h3>
+                    <p>Trained on Leave Policy, Remote Work Policy, and Code of Conduct. Grounded accuracy: 76.0%. Correctly refused external legal advice without attaching unused tools.</p>
+                </div>
+                <div class="card">
+                    <h3>Demo B: Procurement Assistant</h3>
+                    <p>Trained on Marine Spare Parts CSV and Supplier Agreements. Automatically attached CSV lookup and AST calculator tools for catalog lookups and pricing totals.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Built for the OceanAI Jr. GenAI Engineer Assessment &bull; Designed and implemented with clean engineering principles.</p>
+    </footer>
+</body>
+</html>
